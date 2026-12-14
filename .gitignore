@@ -1,0 +1,32 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+coverage/
+.turbo/
+*.tsbuildinfo
+
+# build output (deployed by systemd from /root/assistant-hub/site)
+site/
+
+# server deps + runtime state
+server/node_modules/
+server/data/
+
+# auth secret
+.hub-password
+
+# ===== 凭据绝不能进仓库（2026-12-07：曾误提交过真 key，见 SPEC 第十四节）=====
+**/.pi/auth.json
+**/.pi/models-store.json
+**/*-agent/
+assistants/*/.pi/
+server/data/legacy-sandbox-creds/

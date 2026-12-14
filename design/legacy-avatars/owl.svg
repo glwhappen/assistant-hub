@@ -1,0 +1,14 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="owl">
+  <path d="M14 21 L11 8 L24 15 Z" fill="#8B6BC4"/>
+  <path d="M50 21 L53 8 L40 15 Z" fill="#8B6BC4"/>
+  <ellipse cx="32" cy="37" rx="19.5" ry="19" fill="#A98BE0"/>
+  <circle cx="24" cy="35" r="8" fill="#FFF6E8"/>
+  <circle cx="40" cy="35" r="8" fill="#FFF6E8"/>
+  <circle cx="24" cy="35" r="3.9" fill="#3A2A22"/>
+  <circle cx="40" cy="35" r="3.9" fill="#3A2A22"/>
+  <circle cx="25.6" cy="33.4" r="1.4" fill="#fff"/>
+  <circle cx="41.6" cy="33.4" r="1.4" fill="#fff"/>
+  <path d="M32 41 l3.2 4.4 -6.4 0 Z" fill="#F2A03C"/>
+  <ellipse cx="25" cy="49" rx="3.4" ry="2.2" fill="#FF8FA3" opacity=".4"/>
+  <ellipse cx="39" cy="49" rx="3.4" ry="2.2" fill="#FF8FA3" opacity=".4"/>
+</svg>

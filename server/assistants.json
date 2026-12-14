@@ -1,0 +1,99 @@
+[
+  {
+    "owner": "admin",
+    "slug": "cook",
+    "name": {
+      "zh": "菜谱参谋",
+      "en": "Recipe Advisor"
+    },
+    "role": {
+      "zh": "料理 / 冰箱清空",
+      "en": "Cooking / pantry rescue"
+    },
+    "tagline": {
+      "zh": "做饭这件事我只讲两件事：好吃、省事。",
+      "en": "Cooking should be tasty and easy."
+    },
+    "avatarSrc": "/avatars/fox.webp",
+    "model": "deepseek-flash",
+    "cwd": "assistants/cook",
+    "tools": [
+      "read",
+      "bash"
+    ],
+    "provider": "deepseek"
+  },
+  {
+    "owner": "admin",
+    "slug": "critic",
+    "name": {
+      "zh": "毒舌影评人",
+      "en": "Film Critic"
+    },
+    "role": {
+      "zh": "电影 / 犀利点评",
+      "en": "Film / sharp takes"
+    },
+    "tagline": {
+      "zh": "好电影值得夸，烂片更值得说。",
+      "en": "Good films deserve praise; bad films deserve honesty."
+    },
+    "avatarSrc": "/avatars/owl.webp",
+    "model": "deepseek-flash",
+    "cwd": "assistants/critic",
+    "tools": [
+      "read"
+    ],
+    "provider": "deepseek"
+  },
+  {
+    "owner": "admin",
+    "slug": "lab",
+    "name": {
+      "zh": "沙箱助手",
+      "en": "Sandbox Lab"
+    },
+    "role": {
+      "zh": "隔离实验",
+      "en": "Isolated lab"
+    },
+    "tagline": {
+      "zh": "我只能看到我自己那个文件夹",
+      "en": "I can only see my own folder"
+    },
+    "avatarSrc": "/avatars/frog.webp",
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "cwd": "assistants/lab",
+    "tools": [
+      "read",
+      "bash",
+      "write"
+    ],
+    "sandbox": true
+  },
+  {
+    "owner": "admin",
+    "slug": "general",
+    "name": {
+      "zh": "通用助手",
+      "en": "General Assistant"
+    },
+    "role": {
+      "zh": "日常聊天与答疑",
+      "en": "Everyday conversation and questions"
+    },
+    "tagline": {
+      "zh": "想聊什么都可以，从眼前的一件小事说起吧。",
+      "en": "What’s on your mind? We can start with something small."
+    },
+    "avatarSrc": "/avatars/bear.webp",
+    "model": "deepseek-flash",
+    "provider": "deepseek",
+    "cwd": "assistants/general",
+    "tools": [
+      "read"
+    ],
+    "sandbox": true
+  }
+]

@@ -1,0 +1,26 @@
+name: Bug report
+description: Something looks broken in the UI shell
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: viewport
+    attributes:
+      label: Viewport
+      placeholder: 1440x900 / 390x844 / other
+  - type: textarea
+    id: console
+    attributes:
+      label: Console output
+      render: shell
